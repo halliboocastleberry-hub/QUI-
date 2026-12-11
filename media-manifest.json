@@ -1,0 +1,53 @@
+{
+  "video-1.mp4": {
+    "bytes": 3974478,
+    "sha256": "6b9972a2246c2df91d8c602ab10373d3a62564804a3059751eae632e76a1b24f",
+    "parts": [
+      "media/video-1.part000",
+      "media/video-1.part001",
+      "media/video-1.part002"
+    ]
+  },
+  "video-2.mp4": {
+    "bytes": 4115154,
+    "sha256": "bf7cea6bdae18d3158368c6223dc9307c72ca2fa0b0781019b24c2d0a9b31c3b",
+    "parts": [
+      "media/video-2.part000",
+      "media/video-2.part001",
+      "media/video-2.part002"
+    ]
+  },
+  "video-3.mp4": {
+    "bytes": 22611076,
+    "sha256": "82ebb7eb45aafcf04a6456411667f38a61433a5e7ae189ece3d264dc4382b773",
+    "parts": [
+      "media/video-3.part000",
+      "media/video-3.part001",
+      "media/video-3.part002",
+      "media/video-3.part003",
+      "media/video-3.part004",
+      "media/video-3.part005",
+      "media/video-3.part006",
+      "media/video-3.part007",
+      "media/video-3.part008",
+      "media/video-3.part009",
+      "media/video-3.part010",
+      "media/video-3.part011",
+      "media/video-3.part012",
+      "media/video-3.part013",
+      "media/video-3.part014"
+    ]
+  },
+  "video-4.mp4": {
+    "bytes": 8807063,
+    "sha256": "1e78758bf122a9ffe3cc081a6a5e4a52ffebfb38bf906af67c3949cea9e0b7fa",
+    "parts": [
+      "media/video-4.part000",
+      "media/video-4.part001",
+      "media/video-4.part002",
+      "media/video-4.part003",
+      "media/video-4.part004",
+      "media/video-4.part005"
+    ]
+  }
+}
